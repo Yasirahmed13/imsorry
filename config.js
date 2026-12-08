@@ -8,7 +8,7 @@
    ============================================================ */
 
 const CONFIG = {
-  from: "Sawaira",
+  from: "Yasir",
   to: "my love",      // no name for the receiver: a pet name is used instead
   nickname: "love",
 
@@ -52,33 +52,33 @@ const CONFIG = {
   /* ---------- Photos (Gift 1) ---------- */
   photos: {
     polaroids: [
-      { src: "assets/photos/memories.jpg", caption: "memories with you" },
-      { src: "assets/photos/us-in-frames.jpg", caption: "us, in frames" },
-      { src: "assets/photos/favourite-day.jpg", caption: "my favourite day" },
-      { src: "assets/photos/always-us.jpg", caption: "always us" },
+      { src: "assets/photos/us-12.jpg", caption: "memories with you" },
+      { src: "assets/photos/us-09.jpg", caption: "us, in frames" },
+      { src: "assets/photos/us-03.jpg", caption: "my favourite day" },
+      { src: "assets/photos/us-07.jpg", caption: "always us" },
     ],
     // Two photo-booth strips, 4 photos each
     strips: [
       [
-        "assets/photos/strip-1.jpg",
-        "assets/photos/strip-2.jpg",
-        "assets/photos/strip-3.jpg",
-        "assets/photos/strip-4.jpg",
+        "assets/photos/us-01.jpg",
+        "assets/photos/us-02.jpg",
+        "assets/photos/us-04.jpg",
+        "assets/photos/us-06.jpg",
       ],
       [
-        "assets/photos/strip-5.jpg",
-        "assets/photos/strip-6.jpg",
-        "assets/photos/strip-7.jpg",
-        "assets/photos/strip-8.jpg",
+        "assets/photos/us-10.jpg",
+        "assets/photos/us-14.jpg",
+        "assets/photos/us-13.jpg",
+        "assets/photos/us-11.jpg",
       ],
     ],
   },
 
   /* ---------- Little Surprises carousel ---------- */
   surprises: [
-    { image: "assets/photos/surprise-flowers.jpg", caption: "flowers, because you deserve them 🌷" },
-    { image: "assets/photos/surprise-coffee.jpg", caption: "one coffee date, my treat ☕" },
-    { image: "assets/photos/surprise-hugs.jpg", caption: "unlimited hugs, redeem anytime 🤗" },
+    { image: "assets/photos/us-05.jpg", caption: "flowers, because you deserve them 🌷" },
+    { image: "assets/photos/us-08.jpg", caption: "one coffee date, my treat ☕" },
+    { image: "assets/photos/us-11.jpg", caption: "unlimited hugs, redeem anytime 🤗" },
   ],
 
   /* ---------- Songs ----------
@@ -91,11 +91,11 @@ const CONFIG = {
      Add more songs by copying the block. */
   songs: [
     {
-      title: "Janay",
-      artist: "Harris Saeed",
-      cover: "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02873aad4b90f60c22484ec5a3",
+      title: "Inaam",
+      artist: "Jasleen Royal ft. Badshah",
+      cover: "assets/photos/cover-inaam.jpg",
       spotifyId: "",
-      src: "assets/music/Harris Saeed - Janay.m4a",
+      src: "assets/music/Inaam - Jasleen Royal Ft. Badshah  Ansh Chahal  Offical Lyrcial Video.mp3",
       youtubeId: "",
     },
   ],
@@ -168,13 +168,13 @@ const CONFIG = {
     youAreMy: {
       title: "You Are My",
       words: [
-        "peace 🕊️",
-        "home 🏠",
-        "my lifeline ❤️",
-        "partner in crime 😜",
-        "happy place 🌈",
-        "favourite person ✨",
-        "bestie by choice 💖",
+        "prettiest baby 🥹",
+        "sunshine ☀️",
+        "heart ❤️",
+        "everything ✨",
+        "best friend 🫶",
+        "whole world 🌍",
+        "safe place 🏡",
       ],
     },
 
@@ -196,8 +196,8 @@ const CONFIG = {
           text: "You were trying to tell me how you felt and I was too busy defending myself. I should have just listened. Your feelings always matter to me.",
         },
         {
-          title: "I'm sorry for being stubborn",
-          text: "I let my ego win when I should have let you win. Being right means nothing if it costs me your smile.",
+          title: "I'm sorry for not being present in your life",
+          text: "I haven't been as active in your world as you deserve, even though I truly love listening to you. I'm trying, and I promise I'll always be better than this.",
         },
         {
           title: "I promise to do better",
@@ -211,7 +211,7 @@ const CONFIG = {
       label: "A NOTE",
       heading: "JUST FOR YOU ✦",
       greeting: "To my {nickname},",
-      letter: "I hate it when we fight, and I hate it more when it's my fault. You matter more to me than being right ever will. I'm sorry, truly. 💗",
+      letter: "I'm sorry for being so nonchalant when you needed me to care out loud. I never did it intentionally, and I never meant to make you feel like you don't matter, because you matter to me more than anything. I'm sorry, truly. 💗",
       signature: "Yours always, {from} 💌",
       stamp: "LOVE ❤",
       // The cut-out photo peeking over the corner. Swap for your own (transparent PNG looks best).

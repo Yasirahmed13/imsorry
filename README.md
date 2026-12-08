@@ -32,7 +32,7 @@ Open `config.js` in any text editor, change the values, save and refresh. Nothin
 ### Names
 
 ```js
-from: "Sawaira",    // you
+from: "Yasir",    // you
 to: "my love",      // them (a name or a pet name)
 nickname: "love",   // what you call them
 ```
